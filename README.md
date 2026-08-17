@@ -23,5 +23,5 @@ A personal portfolio website built to showcase my projects, skills, experience, 
 Clone the repository:
 
 ```bash
-git clone <https://github.com/InsidiousLion/Portfolio.git>
-cd <Portfolio>
+git clone https://github.com/InsidiousLion/Portfolio.git
+cd Portfolio
